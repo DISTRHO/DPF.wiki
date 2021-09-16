@@ -7,6 +7,7 @@ Let's start with setting up a folder where our plugin will reside, including DPF
 
 Typically you would go with something like this:
 
+```
 - dpf
 + plugins
   + plugin1
@@ -22,4 +23,4 @@ Typically you would go with something like this:
 - Makefile
 - LICENSE
 - README.md
-
+```
