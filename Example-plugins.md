@@ -1,4 +1,4 @@
-## List of plugins made with DPF:
+## List of plugins made with DPF
  - [DISTRHO glBars](https://github.com/DISTRHO/glBars)
  - [DISTRHO Kars](https://github.com/DISTRHO/Kars)
  - [DISTRHO Mini-Series](https://github.com/DISTRHO/Mini-Series)
@@ -23,7 +23,7 @@
  - [YK Chorus](https://github.com/SpotlightKid/ykchorus)
  - [ZamAudio Suite](https://github.com/zamaudio/zam-plugins)
 
- ## Work in progress
+ ## Work-in-progress plugins
  - [CV-LFO-blender-LV2](https://github.com/BramGiesen/cv-lfo-blender-lv2)
  - [fverb](https://github.com/jpcima/fverb)
  - [Juice Plugins](https://github.com/DISTRHO/JuicePlugins)
