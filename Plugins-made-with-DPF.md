@@ -1,4 +1,4 @@
-## List of plugins made with DPF
+## Released plugins
  - [DISTRHO glBars](https://github.com/DISTRHO/glBars)
  - [DISTRHO Kars](https://github.com/DISTRHO/Kars)
  - [DISTRHO Mini-Series](https://github.com/DISTRHO/Mini-Series)
