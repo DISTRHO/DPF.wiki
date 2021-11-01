@@ -28,6 +28,7 @@
  - [fverb](https://github.com/jpcima/fverb)
  - [Juice Plugins](https://github.com/DISTRHO/JuicePlugins)
  - [gunshot](https://github.com/soerenbnoergaard/gunshot)
+ - [Ildaeil](https://github.com/DISTRHO/Ildaeil)
  - [midiomatic](https://github.com/SpotlightKid/midiomatic)
  - [Shiro Plugins](https://github.com/ninodewit/SHIRO-Plugins/)
  - [Shiru Plugins](https://github.com/linuxmao-org/shiru-plugins)
