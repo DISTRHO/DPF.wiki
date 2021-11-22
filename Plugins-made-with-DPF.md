@@ -32,5 +32,6 @@
  - [midiomatic](https://github.com/SpotlightKid/midiomatic)
  - [Shiro Plugins](https://github.com/ninodewit/SHIRO-Plugins/)
  - [Shiru Plugins](https://github.com/linuxmao-org/shiru-plugins)
+ - [MultiChord](https://github.com/riban-bw/lv2)
 
 Checking the [github "DPF" tag](https://github.com/topics/dpf) can potentially bring up other DPF-made plugins.
