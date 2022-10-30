@@ -1,5 +1,7 @@
 ## Released plugins
+ - [DISTRHO Cardinal](https://github.com/DISTRHO/Cardinal)
  - [DISTRHO glBars](https://github.com/DISTRHO/glBars)
+ - [DISTRHO Ildaeil](https://github.com/DISTRHO/Ildaeil)
  - [DISTRHO Kars](https://github.com/DISTRHO/Kars)
  - [DISTRHO Mini-Series](https://github.com/DISTRHO/Mini-Series)
  - [DISTRHO MVerb](https://github.com/DISTRHO/MVerb)
@@ -16,7 +18,6 @@
  - [Spectacle-analyzer](https://github.com/jpcima/spectacle/)
  - [Stone Phaser](https://github.com/jpcima/stone-phaser)
  - [String-machine](https://github.com/jpcima/string-machine)
- - [Uhhyou Plugins](https://github.com/ryukau/LV2Plugins)
  - [VL1-emulator](https://github.com/linuxmao-org/VL1-emulator)
  - [Wolf Shaper](https://github.com/pdesaulniers/wolf-shaper)
  - [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum)
@@ -28,7 +29,6 @@
  - [fverb](https://github.com/jpcima/fverb)
  - [Juice Plugins](https://github.com/DISTRHO/JuicePlugins)
  - [gunshot](https://github.com/soerenbnoergaard/gunshot)
- - [Ildaeil](https://github.com/DISTRHO/Ildaeil)
  - [midiomatic](https://github.com/SpotlightKid/midiomatic)
  - [Shiro Plugins](https://github.com/ninodewit/SHIRO-Plugins/)
  - [Shiru Plugins](https://github.com/linuxmao-org/shiru-plugins)
