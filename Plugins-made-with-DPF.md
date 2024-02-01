@@ -33,5 +33,6 @@
  - [Shiro Plugins](https://github.com/ninodewit/SHIRO-Plugins/)
  - [Shiru Plugins](https://github.com/linuxmao-org/shiru-plugins)
  - [MultiChord](https://github.com/riban-bw/lv2)
+ - [Misstrhortion](https://github.com/bandithedoge/misstrhortion)
 
 Checking the [github "DPF" tag](https://github.com/topics/dpf) can potentially bring up other DPF-made plugins.
