@@ -21,6 +21,9 @@
  - [VL1-emulator](https://github.com/linuxmao-org/VL1-emulator)
  - [Wolf Shaper](https://github.com/pdesaulniers/wolf-shaper)
  - [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum)
+ - [WSTD-DL3Y](https://github.com/Wasted-Audio/wstd-dl3y)
+ - [WSTD-FL3NGR](https://github.com/wasted-Audio/wstd-fl3ngr)
+ - [WSTD-M3NGLR](https://github.com/Wasted-Audio/wstd-m3nglr)
  - [YK Chorus](https://github.com/SpotlightKid/ykchorus)
  - [ZamAudio Suite](https://github.com/zamaudio/zam-plugins)
 
