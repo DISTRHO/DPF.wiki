@@ -10,6 +10,7 @@
  - [DISTRHO ProM](https://github.com/DISTRHO/ProM)
  - [Dragonfly Reverb](https://michaelwillis.github.io/dragonfly-reverb)
  - [Fogpad-port](https://github.com/linuxmao-org/fogpad-port)
+ - [MiMi-d](https://github.com/polluxsynth/audio-plugins)
  - [Ninjas2](https://github.com/rghvdberg/ninjas2)
  - [osamc-lv2-workshop](https://github.com/osamc-lv2-workshop/lv2-workshop) (simple plugins code examples)
  - [QuadraFuzz](https://github.com/jpcima/quadrafuzz)
