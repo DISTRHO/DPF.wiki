@@ -33,9 +33,9 @@
  - [VL1-emulator](https://github.com/linuxmao-org/VL1-emulator)
  - [Wolf Shaper](https://github.com/pdesaulniers/wolf-shaper)
  - [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum)
- - [WSTD-DL3Y](https://github.com/Wasted-Audio/wstd-dl3y)
- - [WSTD-FL3NGR](https://github.com/wasted-Audio/wstd-fl3ngr)
- - [WSTD-M3NGLR](https://github.com/Wasted-Audio/wstd-m3nglr)
+ - [WSTD-DL3Y](https://github.com/Wasted-Audio/wstd-dl3y) - A multi-band delay effect plugin
+ - [WSTD-FL3NGR](https://github.com/wasted-Audio/wstd-fl3ngr) - A multi-band flanger effect plugin
+ - [WSTD-M3NGLR](https://github.com/Wasted-Audio/wstd-m3nglr) - A multi-band and configurable distortion effect plugin
  - [YK Chorus](https://github.com/SpotlightKid/ykchorus) - A chorus audio effect plugin based on DSP code by Togu Audio Line (TAL)
  - [ZamAudio Suite](https://github.com/zamaudio/zam-plugins)
 
