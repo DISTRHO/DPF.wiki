@@ -1,5 +1,9 @@
 ## Released plugins
+ - [ADT](https://github.com/SpotlightKid/adt)
  - [AIDA-X](https://github.com/AidaDSP/AIDA-X)
+ - [CChorus](https://github.com/SpotlightKid/cchorus)
+ - [DF JPverb](https://github.com/SpotlightKid/dfjpverb)
+ - [DF Zita Rev1](https://github.com/SpotlightKid/dfzitarev1)
  - [DISTRHO Cardinal](https://github.com/DISTRHO/Cardinal)
  - [DISTRHO glBars](https://github.com/DISTRHO/glBars)
  - [DISTRHO Ildaeil](https://github.com/DISTRHO/Ildaeil)
@@ -11,16 +15,21 @@
  - [DISTRHO Pitch-Tracking Series](https://github.com/DISTRHO/PitchTrackingSeries)
  - [DISTRHO ProM](https://github.com/DISTRHO/ProM)
  - [Dragonfly Reverb](https://michaelwillis.github.io/dragonfly-reverb)
+ - [FAUST filters](https://github.com/SpotlightKid/faustfilters)
  - [Fogpad-port](https://github.com/linuxmao-org/fogpad-port)
  - [master_me](https://github.com/trummerschlunk/master_me)
  - [MiMi-d](https://github.com/polluxsynth/audio-plugins)
+ - [MIDI-o-matic](https://github.com/SpotlightKid/midiomatic)
  - [Ninjas2](https://github.com/rghvdberg/ninjas2)
  - [QuadraFuzz](https://github.com/jpcima/quadrafuzz)
  - [Regrader-Port](https://github.com/linuxmao-org/regrader-port)
  - [Rezonateur](https://github.com/jpcima/rezonateur)
+ - [SendMixer](https://github.com/SpotlightKid/sendmixer)
  - [Spectacle-analyzer](https://github.com/jpcima/spectacle/)
+ - [Stereo Cross Delay](https://github.com/SpotlightKid/stereocrossdelay)
  - [Stone Phaser](https://github.com/jpcima/stone-phaser)
  - [String-machine](https://github.com/jpcima/string-machine)
+ - [Transport Gate](https://github.com/SpotlightKid/transportgate)
  - [VL1-emulator](https://github.com/linuxmao-org/VL1-emulator)
  - [Wolf Shaper](https://github.com/pdesaulniers/wolf-shaper)
  - [Wolf Spectrum](https://github.com/pdesaulniers/wolf-spectrum)
@@ -31,8 +40,10 @@
  - [ZamAudio Suite](https://github.com/zamaudio/zam-plugins)
 
  ## Development tools
- - [dpf-cmake-action](https://github.com/DISTRHO/dpf-cmake-action) (automatic builds + releases using github actions)
- - [dpf-makefile-action](https://github.com/DISTRHO/dpf-makefile-action) (automatic builds + releases using github actions)
+ - [cookiecutter-dpf-effect](https://github.com/SpotlightKid/cookiecutter-dpf-effect)
+ - [dpf-cmake-action](https://github.com/DISTRHO/dpf-cmake-action) (automatic builds + releases using GitHub actions)
+ - [dpf-faust-project-template](https://github.com/SpotlightKid/dpf-faust-project-template)
+ - [dpf-makefile-action](https://github.com/DISTRHO/dpf-makefile-action) (automatic builds + releases using GitHub actions)
  - [imgui-template-plugin](https://github.com/DISTRHO/imgui-template-plugin)
  - [lvgl-template-plugin](https://github.com/DISTRHO/lvgl-template-plugin)
  - [osamc-lv2-workshop](https://github.com/osamc-lv2-workshop/lv2-workshop) (simple plugins code examples)
@@ -48,10 +59,13 @@
  - [fverb](https://github.com/jpcima/fverb)
  - [gunshot](https://github.com/soerenbnoergaard/gunshot)
  - [Juice Plugins](https://github.com/DISTRHO/JuicePlugins)
- - [midiomatic](https://github.com/SpotlightKid/midiomatic)
  - [Misstrhortion](https://github.com/bandithedoge/misstrhortion)
  - [MultiChord](https://github.com/riban-bw/lv2)
  - [Shiro Plugins](https://github.com/ninodewit/SHIRO-Plugins/)
  - [Shiru Plugins](https://github.com/linuxmao-org/shiru-plugins)
 
 Checking the [github "DPF" tag](https://github.com/topics/dpf) can potentially bring up other DPF-made plugins.
+
+[cookiecutter]: https://github.com/audreyr/cookiecutter
+[copier]: https://github.com/copier-org/copier
+[faust]: https://faust.grame.fr/
