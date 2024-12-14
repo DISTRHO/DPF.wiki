@@ -2,8 +2,8 @@
  - [ADT](https://github.com/SpotlightKid/adt) - Automatic double tracking (not only) for vocals
  - [AIDA-X](https://github.com/AidaDSP/AIDA-X)
  - [CChorus](https://github.com/SpotlightKid/cchorus) - A versatile stereo chorus
- - [DF JPverb](https://github.com/SpotlightKid/dfjpverb) - A lush algorithmic reverb and based on a [FAUST] library function
- - [DF Zita Rev1](https://github.com/SpotlightKid/dfzitarev1) - A feedback-delay-network reverb and based on a [FAUST] library demo
+ - [DF JPverb](https://github.com/SpotlightKid/dfjpverb) - A lush algorithmic reverb based on a [FAUST] library function
+ - [DF Zita Rev1](https://github.com/SpotlightKid/dfzitarev1) - A feedback-delay-network reverb based on a [FAUST] library demo
  - [DISTRHO Cardinal](https://github.com/DISTRHO/Cardinal)
  - [DISTRHO glBars](https://github.com/DISTRHO/glBars)
  - [DISTRHO Ildaeil](https://github.com/DISTRHO/Ildaeil)
@@ -46,13 +46,13 @@
  - [dpf-makefile-action](https://github.com/DISTRHO/dpf-makefile-action) - Automatic builds + releases using GitHub actions for DPF projects using Makefiles
  - [imgui-template-plugin](https://github.com/DISTRHO/imgui-template-plugin)
  - [lvgl-template-plugin](https://github.com/DISTRHO/lvgl-template-plugin)
- - [osamc-lv2-workshop](https://github.com/osamc-lv2-workshop/lv2-workshop) (simple plugins code examples)
- - [HVCC](https://github.com/Wasted-Audio/hvcc) (uses DPF to wrap PD-to-C/C++ DSP code)
+ - [osamc-lv2-workshop](https://github.com/osamc-lv2-workshop/lv2-workshop) - Simple plugins code examples
+ - [HVCC](https://github.com/Wasted-Audio/hvcc) - Uses DPF to wrap PD-to-C/C++ DSP code
 
  ## Work-in-progress plugins
  - [CV-LFO-blender-LV2](https://github.com/BramGiesen/cv-lfo-blender-lv2)
- - [DISTRHO Dear Plugins](https://github.com/DISTRHO/dear-plugins) (example plugins using Dear ImGui)
- - [DISTRHO Fadeli](https://github.com/DISTRHO/Fadeli) (Faust Demo Library content as DPF-based plugins)
+ - [DISTRHO Dear Plugins](https://github.com/DISTRHO/dear-plugins) - Example plugins using Dear ImGui
+ - [DISTRHO Fadeli](https://github.com/DISTRHO/Fadeli) - [FAUST] Demo Library content as DPF-based plugins
  - [DISTRHO One-Knob Series](https://github.com/DISTRHO/OneKnob-Series)
  - [DISTRHO Juice Plugins](https://github.com/DISTRHO/JuicePlugins)
  - [DISTRHO Zinc](https://github.com/DISTRHO/Zinc)
