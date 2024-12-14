@@ -36,7 +36,7 @@
  - [imgui-template-plugin](https://github.com/DISTRHO/imgui-template-plugin)
  - [lvgl-template-plugin](https://github.com/DISTRHO/lvgl-template-plugin)
  - [osamc-lv2-workshop](https://github.com/osamc-lv2-workshop/lv2-workshop) (simple plugins code examples)
- - [HVCC](https://github.com/Wasted-Audio/hvcc) (uses DPF to wrap PD-to-C/c++ DSP code)
+ - [HVCC](https://github.com/Wasted-Audio/hvcc) (uses DPF to wrap PD-to-C/C++ DSP code)
 
  ## Work-in-progress plugins
  - [CV-LFO-blender-LV2](https://github.com/BramGiesen/cv-lfo-blender-lv2)
