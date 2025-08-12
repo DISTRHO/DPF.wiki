@@ -18,7 +18,7 @@
  - [FAUST filters](https://github.com/SpotlightKid/faustfilters) - A collection of virtual-analog filter multi-format audio plugins
  - [Fogpad-port](https://github.com/linuxmao-org/fogpad-port)
  - [master_me](https://github.com/trummerschlunk/master_me)
- - [MiMi-d](https://github.com/polluxsynth/audio-plugins)
+ - [MiMi-d](https://github.com/polluxsynth/audio-plugins) - Comprehensive two oscillator virtual analog synth (primarily for the Zynthian platform)
  - [MIDI-o-matic](https://github.com/SpotlightKid/midiomatic) - A collection of MIDI filter, generator and processor plugins
  - [Ninjas2](https://github.com/rghvdberg/ninjas2)
  - [QuadraFuzz](https://github.com/jpcima/quadrafuzz)
