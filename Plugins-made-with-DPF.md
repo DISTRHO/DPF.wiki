@@ -25,6 +25,7 @@
  - [Regrader-Port](https://github.com/linuxmao-org/regrader-port)
  - [Rezonateur](https://github.com/jpcima/rezonateur)
  - [SendMixer](https://github.com/SpotlightKid/sendmixer) - A stereo channel strip plugin with one master gain and two pre/post-fader sends
+ - [SMS-Anville sampler](https://github.com/sirsipe/SMS-Plugins) - Stereo chopping sampler
  - [Spectacle-analyzer](https://github.com/jpcima/spectacle/)
  - [Stereo Cross Delay](https://github.com/SpotlightKid/stereocrossdelay) - A stereo delay plugin with feedback and cross-mixing
  - [Stone Phaser](https://github.com/jpcima/stone-phaser)
